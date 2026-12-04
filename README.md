@@ -153,19 +153,6 @@ destination bucket.
   the destination bucket?             
   -----------------------------------------------------------------------
 
-## 📸 Screenshots
-
-Add the screenshots to a folder named `Screenshots` in this repository,
-using these filenames:
-
-### Café Static Website
-
-![Café Static Website](Screenshots/01-Website.png)
-
-### Final AWS Academy Grade
-
-![Final Lab Grade -- 29/29](Screenshots/02-Grading-Result.png)
-
 ## 📊 Final Result
 
 **Final Score: 29/29 -- 100%**
